@@ -5,6 +5,8 @@ proteomics data. Input matrices use samples in rows and proteins/features in
 columns. The workflow assigns proteins to three missingness zones and then
 uses a method tailored to each zone.
 
+By Yu Jiang, Yuanjin Liu, Fen Yang 
+
 ## Installation
 
 From the package directory:
